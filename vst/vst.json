@@ -1,0 +1,15 @@
+{
+ "name": "Jungle Machine",
+ "vendor": "35tr4m0n10",
+ "uid": "JgMc",
+ "version": 2300,
+ "so": "jungle.so",
+ "params": "params.json",
+ "programs": {"param": "ptn"},
+ "build": {"root": "..", "sources": ["src/brk.cpp", "src/pattern.cpp", "src/midifile.cpp", "src/touch.cpp", "src/mpc_engine.cpp"], "cflags": ["-std=gnu++17", "-Isrc", "-D_FILE_OFFSET_BITS=64"], "libs": ["-lm", "-lpthread"]},
+ "layout": "layout.conf",
+ "art": "html",
+ "tile": "art/tile.png",
+ "defines": {"MODULE_SUBDIR": "\"breaks\"", "HAS_SONG_POS": 1, "PARAM_TEXT_MAX": 64, "STATE_MAX": 32768, "HAS_DISPLAY_REV": 1, "DISPLAY_REV_NO_UPDATE": 1, "DISPLAY_REV_THREAD": 1, "DISPLAY_REV_MS": 40, "ON_NO_UPDATE_PREFIX": "\"st_\""},
+ "targets": ["armv7", "aarch64"]
+}

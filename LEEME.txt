@@ -1,0 +1,33 @@
+JUNGLE MACHINE 2.3.0  (35tr4m0n10)   para Akai Force / MPC, MPC OS 3.10.1 o posterior
+
+INSTALAR
+1. Copia la carpeta "35tr4m0n10 - VST - Jungle Machine" (de Gen1 en la Force) dentro de "VST2 Plugins" en la tarjeta o el disco de la Force.
+2. Reinicia la Force. Añade el plugin a una pista como cualquier instrumento.
+
+PLAY Y STOP: el plugin suena solo con el PLAY de la Force y se calla con el STOP. No tiene PLAY propio.
+
+AMEN (pantalla principal)
+- La onda es el sample, cortado en slices: rosa bombo, amarillo caja, verde hat y ghost. El cursor va por donde suena y el slice se ilumina en blanco.
+- Toca un patron y cambia al instante. ORIGINAL = el break tal cual. JUNGLE 1-15 = hechos por el plugin. Despues, tus MIDI. Las flechas pasan de pagina.
+- NUEVO: cambia el JUNGLE elegido por otro distinto. VARIAR: cuanto se sale del patron en cada vuelta.
+SECUENCIA: las notas del patron, dos compases a la vista, una fila por tipo de golpe.
+- Toca una nota para elegirla y tocala otra vez para mutearla. Arrastrala a otro paso o a otra fila. Toca un hueco para poner una nota.
+- Los botones cambian la nota elegida: slice, tono, mutear, borrar, roll, reversa y volumen. DESHACER quita el ultimo cambio. ORIGINAL devuelve el patron como era.
+- Cada golpe corta al anterior, asi que cabe una nota por paso. Los patrones editados llevan * en la lista y se guardan con el proyecto (hasta 24).
+EFECTOS: ocho efectos con su boton y su intensidad, ajustes, GRABAR (lo que suena, efectos incluidos, por vueltas enteras, maximo 2 minutos) y EXPORTAR (WAV y MIDI del patron). Van a "Jungle Export".
+Q-LINKS 9 A 16 (pulsa KNOBS para pasar al segundo banco): ROLL, STUTTER, REVERSA, FRENO, MITAD, GATE, STRETCH, ECO.
+- El efecto suena mientras tocas el mando y se apaga al soltarlo. Al girarlo cambias la intensidad, que se queda guardada. Puedes tocar varios a la vez.
+- MPC no avisa a los plugins del toque: Jungle Machine lo lee, sin modificar nada, del trafico USB entre la Force y sus propios mandos. Solo en la Force. Donde no se pueda leer, el efecto suena mientras giras y se apaga 0,4 s despues.
+- Con dos Jungle Machine en el proyecto, el toque activa el efecto en los dos.
+SAMPLE: elegir otro sample (los amen salen primero).
+
+TUS SAMPLES: WAV en la carpeta "breaks" del plugin o en "Breaks" en la raiz de cualquier disco. El plugin arranca con "breaks/Amen.wav".
+TUS PATRONES MIDI: .mid en una carpeta que empiece por "Patrones" en la raiz de cualquier disco. Se usan los primeros 4 compases.
+
+DESDE LA FORCE
+Notas 36-99 = patrones 1-64 de la lista (o los slices, si LOS PADS TOCAN esta en SLICES) | 16-23 efectos | Program Change = patron
+Un clip con una nota al principio cambia de patron al lanzarlo.
+
+COMPILAR: github.com/open-mpc/mpc-vst-plugins, tools/build_port.sh Codigo/vst/vst.json
+Usa Codigo/tools/shadow_skin.py en lugar del suyo.
+Letra: Barlow Condensed (SIL Open Font License, Codigo/tools/BarlowCondensed-LICENSE.txt).

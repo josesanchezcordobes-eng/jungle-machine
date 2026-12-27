@@ -1,0 +1,12 @@
+:root { --seg-size: 19px; --label-size: 17px; --button-size: 19px; }
+.seg-tx, .button-tx { font-weight: 700; }
+.button-tx, .td3 .button-tx { fill: #080a08 !important; }
+/* main page: letters on the pads, names beside the lamps */
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url("../tools/BarlowCondensed-Bold.ttf"); }
+.look-image .button-tx { font-family: "Barlow Condensed"; font-weight: 700; font-size: 29px; letter-spacing: 0; }
+.seg:has(> svg[width="115"]) .seg-tx { font-family: "Barlow Condensed"; font-weight: 700; font-size: 44px; fill: #0a0a08; }
+.seg:has(> svg[width="130"]) .seg-tx { font-family: "Barlow Condensed"; font-weight: 700; font-size: 19px; fill: #ffec00; text-anchor: start; transform: translateX(-29px); }
+.seg:has(> svg[width="258"]) .seg-tx { font-family: "Barlow Condensed"; font-weight: 700; font-size: 23px; fill: #ffec00; text-anchor: start; transform: translateX(-80px); }
+.seg.on:has(> svg[width="130"]) .seg-tx, .seg.on:has(> svg[width="258"]) .seg-tx { fill: #ff0a9b; }
+/* 2.0: names on the effect buttons and the wide ones */
+.seg:has(> svg[width="150"]) .seg-tx { font-family: "Barlow Condensed"; font-weight: 700; font-size: 27px; fill: #0a0a08; }

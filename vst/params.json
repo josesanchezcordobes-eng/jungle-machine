@@ -1,0 +1,5067 @@
+[
+{
+"key": "brk",
+"name": "Break",
+"min": 0,
+"max": 998,
+"default": 0,
+"display": "int",
+"nudge_pct": 10
+},
+{
+"key": "pat",
+"name": "Patron",
+"options": [
+"A",
+"B",
+"C",
+"D",
+"E",
+"F",
+"G",
+"H"
+],
+"default": "A"
+},
+{
+"key": "play",
+"name": "Modo",
+"options": [
+"AUTO",
+"CLIP",
+"PADS"
+],
+"default": "AUTO"
+},
+{
+"key": "chop",
+"name": "Chop",
+"min": 0,
+"max": 100,
+"default": 45,
+"display": "int"
+},
+{
+"key": "variety",
+"name": "Variedad",
+"min": 0,
+"max": 100,
+"default": 35,
+"display": "int"
+},
+{
+"key": "repeat",
+"name": "Repetir",
+"min": 0,
+"max": 100,
+"default": 50,
+"display": "int"
+},
+{
+"key": "style",
+"name": "Estilo",
+"options": [
+"RODADO",
+"LOOP",
+"PROGRAMADO",
+"SINCOPADO",
+"HALFTIME",
+"BREAKCORE"
+],
+"default": "RODADO"
+},
+{
+"key": "swing",
+"name": "Swing",
+"min": 0,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "groove",
+"name": "Groove",
+"min": 0,
+"max": 100,
+"default": 60,
+"display": "int"
+},
+{
+"key": "mutate",
+"name": "Mutar",
+"min": 0,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "ghost",
+"name": "Ghost",
+"min": 0,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "roll",
+"name": "Rolls",
+"min": 0,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "reverse",
+"name": "Reversa",
+"min": 0,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "fill",
+"name": "Fills",
+"min": 0,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "chaos",
+"name": "Caos",
+"min": 0,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "lock",
+"name": "Anclas",
+"options": [
+"OFF",
+"ON"
+],
+"default": "ON"
+},
+{
+"key": "engine",
+"name": "Motor",
+"options": [
+"REPITCH",
+"ORIGINAL",
+"STRETCH"
+],
+"default": "REPITCH"
+},
+{
+"key": "tune",
+"name": "Tono",
+"min": -12,
+"max": 12,
+"default": 0,
+"display": "int"
+},
+{
+"key": "length",
+"name": "Largo",
+"min": 5,
+"max": 100,
+"default": 100,
+"display": "int"
+},
+{
+"key": "filter",
+"name": "Filtro",
+"min": -100,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "drive",
+"name": "Drive",
+"min": 0,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "output",
+"name": "Volumen",
+"min": 0,
+"max": 100,
+"default": 85,
+"display": "int"
+},
+{
+"key": "perf",
+"name": "Efecto",
+"options": [
+"OFF",
+"ROLL",
+"STUTTER",
+"REVERSA",
+"FRENO",
+"MITAD",
+"GATE",
+"STRETCH",
+"ECO"
+],
+"default": "OFF"
+},
+{
+"key": "bars",
+"name": "Compases",
+"options": [
+"1",
+"2",
+"4"
+],
+"default": "4"
+},
+{
+"key": "prev",
+"name": "Escuchar",
+"options": [
+"OFF",
+"ON"
+],
+"default": "OFF",
+"automatable": false
+},
+{
+"key": "beats",
+"name": "Beats",
+"options": [
+"AUTO",
+"B4",
+"B8",
+"B16",
+"B32",
+"B64"
+],
+"default": "AUTO",
+"automatable": false
+},
+{
+"key": "part",
+"name": "Parte",
+"min": 1,
+"max": 8,
+"default": 1,
+"display": "int"
+},
+{
+"key": "sens",
+"name": "Sensibilidad",
+"min": 0,
+"max": 100,
+"default": 70,
+"display": "int"
+},
+{
+"key": "tool",
+"name": "Herramienta",
+"options": [
+"MUTE",
+"SLICE",
+"ROLL",
+"REVERSA",
+"VOLUMEN",
+"TONO"
+],
+"default": "MUTE",
+"automatable": false
+},
+{
+"key": "stool",
+"name": "Toque slice",
+"options": [
+"ESCUCHAR",
+"CAMBIAR TIPO"
+],
+"default": "ESCUCHAR",
+"automatable": false
+},
+{
+"key": "space",
+"name": "Reverb",
+"min": 0,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "width",
+"name": "Anchura",
+"min": 0,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "gen",
+"name": "Generar",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "gen_all",
+"name": "Generar todos",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "commit",
+"name": "Fijar",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "export",
+"name": "Exportar",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "pg_prev",
+"name": "Pagina -",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "pg_next",
+"name": "Pagina +",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "bname",
+"name": "Nombre",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "binfo",
+"name": "Info",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "msg",
+"name": "Mensaje",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pginfo",
+"name": "Pagina",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_1",
+"name": "Break 1",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_2",
+"name": "Break 2",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_3",
+"name": "Break 3",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_4",
+"name": "Break 4",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_5",
+"name": "Break 5",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_6",
+"name": "Break 6",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_7",
+"name": "Break 7",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_8",
+"name": "Break 8",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_9",
+"name": "Break 9",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_10",
+"name": "Break 10",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_11",
+"name": "Break 11",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_12",
+"name": "Break 12",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_13",
+"name": "Break 13",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_14",
+"name": "Break 14",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_15",
+"name": "Break 15",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "lb_16",
+"name": "Break 16",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_1",
+"name": "Paso 1",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_2",
+"name": "Paso 2",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_3",
+"name": "Paso 3",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_4",
+"name": "Paso 4",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_5",
+"name": "Paso 5",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_6",
+"name": "Paso 6",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_7",
+"name": "Paso 7",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_8",
+"name": "Paso 8",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_9",
+"name": "Paso 9",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_10",
+"name": "Paso 10",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_11",
+"name": "Paso 11",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_12",
+"name": "Paso 12",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_13",
+"name": "Paso 13",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_14",
+"name": "Paso 14",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_15",
+"name": "Paso 15",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_16",
+"name": "Paso 16",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_17",
+"name": "Paso 17",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_18",
+"name": "Paso 18",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_19",
+"name": "Paso 19",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_20",
+"name": "Paso 20",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_21",
+"name": "Paso 21",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_22",
+"name": "Paso 22",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_23",
+"name": "Paso 23",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_24",
+"name": "Paso 24",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_25",
+"name": "Paso 25",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_26",
+"name": "Paso 26",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_27",
+"name": "Paso 27",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_28",
+"name": "Paso 28",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_29",
+"name": "Paso 29",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_30",
+"name": "Paso 30",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_31",
+"name": "Paso 31",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_32",
+"name": "Paso 32",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_33",
+"name": "Paso 33",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_34",
+"name": "Paso 34",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_35",
+"name": "Paso 35",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_36",
+"name": "Paso 36",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_37",
+"name": "Paso 37",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_38",
+"name": "Paso 38",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_39",
+"name": "Paso 39",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_40",
+"name": "Paso 40",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_41",
+"name": "Paso 41",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_42",
+"name": "Paso 42",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_43",
+"name": "Paso 43",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_44",
+"name": "Paso 44",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_45",
+"name": "Paso 45",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_46",
+"name": "Paso 46",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_47",
+"name": "Paso 47",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_48",
+"name": "Paso 48",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_49",
+"name": "Paso 49",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_50",
+"name": "Paso 50",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_51",
+"name": "Paso 51",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_52",
+"name": "Paso 52",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_53",
+"name": "Paso 53",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_54",
+"name": "Paso 54",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_55",
+"name": "Paso 55",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_56",
+"name": "Paso 56",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_57",
+"name": "Paso 57",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_58",
+"name": "Paso 58",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_59",
+"name": "Paso 59",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_60",
+"name": "Paso 60",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_61",
+"name": "Paso 61",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_62",
+"name": "Paso 62",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_63",
+"name": "Paso 63",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "st_64",
+"name": "Paso 64",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_1",
+"name": "Slice 1",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_2",
+"name": "Slice 2",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_3",
+"name": "Slice 3",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_4",
+"name": "Slice 4",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_5",
+"name": "Slice 5",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_6",
+"name": "Slice 6",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_7",
+"name": "Slice 7",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_8",
+"name": "Slice 8",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_9",
+"name": "Slice 9",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_10",
+"name": "Slice 10",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_11",
+"name": "Slice 11",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_12",
+"name": "Slice 12",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_13",
+"name": "Slice 13",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_14",
+"name": "Slice 14",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_15",
+"name": "Slice 15",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_16",
+"name": "Slice 16",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_17",
+"name": "Slice 17",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_18",
+"name": "Slice 18",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_19",
+"name": "Slice 19",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_20",
+"name": "Slice 20",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_21",
+"name": "Slice 21",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_22",
+"name": "Slice 22",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_23",
+"name": "Slice 23",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_24",
+"name": "Slice 24",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_25",
+"name": "Slice 25",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_26",
+"name": "Slice 26",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_27",
+"name": "Slice 27",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_28",
+"name": "Slice 28",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_29",
+"name": "Slice 29",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_30",
+"name": "Slice 30",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_31",
+"name": "Slice 31",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_32",
+"name": "Slice 32",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_33",
+"name": "Slice 33",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_34",
+"name": "Slice 34",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_35",
+"name": "Slice 35",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_36",
+"name": "Slice 36",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_37",
+"name": "Slice 37",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_38",
+"name": "Slice 38",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_39",
+"name": "Slice 39",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_40",
+"name": "Slice 40",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_41",
+"name": "Slice 41",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_42",
+"name": "Slice 42",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_43",
+"name": "Slice 43",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_44",
+"name": "Slice 44",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_45",
+"name": "Slice 45",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_46",
+"name": "Slice 46",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_47",
+"name": "Slice 47",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_48",
+"name": "Slice 48",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_49",
+"name": "Slice 49",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_50",
+"name": "Slice 50",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_51",
+"name": "Slice 51",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_52",
+"name": "Slice 52",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_53",
+"name": "Slice 53",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_54",
+"name": "Slice 54",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_55",
+"name": "Slice 55",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_56",
+"name": "Slice 56",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_57",
+"name": "Slice 57",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_58",
+"name": "Slice 58",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_59",
+"name": "Slice 59",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_60",
+"name": "Slice 60",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_61",
+"name": "Slice 61",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_62",
+"name": "Slice 62",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_63",
+"name": "Slice 63",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sl_64",
+"name": "Slice 64",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_1",
+"name": "Color 1",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_2",
+"name": "Color 2",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_3",
+"name": "Color 3",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_4",
+"name": "Color 4",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_5",
+"name": "Color 5",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_6",
+"name": "Color 6",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_7",
+"name": "Color 7",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_8",
+"name": "Color 8",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_9",
+"name": "Color 9",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_10",
+"name": "Color 10",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_11",
+"name": "Color 11",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_12",
+"name": "Color 12",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_13",
+"name": "Color 13",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_14",
+"name": "Color 14",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_15",
+"name": "Color 15",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_16",
+"name": "Color 16",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_17",
+"name": "Color 17",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_18",
+"name": "Color 18",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_19",
+"name": "Color 19",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_20",
+"name": "Color 20",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_21",
+"name": "Color 21",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_22",
+"name": "Color 22",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_23",
+"name": "Color 23",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_24",
+"name": "Color 24",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_25",
+"name": "Color 25",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_26",
+"name": "Color 26",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_27",
+"name": "Color 27",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_28",
+"name": "Color 28",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_29",
+"name": "Color 29",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_30",
+"name": "Color 30",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_31",
+"name": "Color 31",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_32",
+"name": "Color 32",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_33",
+"name": "Color 33",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_34",
+"name": "Color 34",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_35",
+"name": "Color 35",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_36",
+"name": "Color 36",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_37",
+"name": "Color 37",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_38",
+"name": "Color 38",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_39",
+"name": "Color 39",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_40",
+"name": "Color 40",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_41",
+"name": "Color 41",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_42",
+"name": "Color 42",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_43",
+"name": "Color 43",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_44",
+"name": "Color 44",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_45",
+"name": "Color 45",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_46",
+"name": "Color 46",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_47",
+"name": "Color 47",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_48",
+"name": "Color 48",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_49",
+"name": "Color 49",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_50",
+"name": "Color 50",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_51",
+"name": "Color 51",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_52",
+"name": "Color 52",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_53",
+"name": "Color 53",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_54",
+"name": "Color 54",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_55",
+"name": "Color 55",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_56",
+"name": "Color 56",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_57",
+"name": "Color 57",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_58",
+"name": "Color 58",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_59",
+"name": "Color 59",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_60",
+"name": "Color 60",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_61",
+"name": "Color 61",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_62",
+"name": "Color 62",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_63",
+"name": "Color 63",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "tint_64",
+"name": "Color 64",
+"min": 0,
+"max": 5,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "mg_prev",
+"name": "Pagina MIDI -",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "mg_next",
+"name": "Pagina MIDI +",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "m_left",
+"name": "Columna izquierda",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "m_right",
+"name": "Columna derecha",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "mginfo",
+"name": "Pagina MIDI",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mname",
+"name": "Archivo MIDI",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_1",
+"name": "MIDI 1",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_2",
+"name": "MIDI 2",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_3",
+"name": "MIDI 3",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_4",
+"name": "MIDI 4",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_5",
+"name": "MIDI 5",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_6",
+"name": "MIDI 6",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_7",
+"name": "MIDI 7",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_8",
+"name": "MIDI 8",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_9",
+"name": "MIDI 9",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_10",
+"name": "MIDI 10",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_11",
+"name": "MIDI 11",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_12",
+"name": "MIDI 12",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_13",
+"name": "MIDI 13",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_14",
+"name": "MIDI 14",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_15",
+"name": "MIDI 15",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "mb_16",
+"name": "MIDI 16",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "chop_v",
+"name": "Chop valor",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "swing_v",
+"name": "Swing valor",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "tune_v",
+"name": "Tono valor",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "length_v",
+"name": "Largo valor",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "filter_v",
+"name": "Filtro valor",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "drive_v",
+"name": "Drive valor",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "rec",
+"name": "Grabar",
+"options": [
+"OFF",
+"ON"
+],
+"default": "OFF",
+"automatable": false
+},
+{
+"key": "times",
+"name": "Estirar",
+"min": 2,
+"max": 8,
+"default": 4,
+"display": "int"
+},
+{
+"key": "grain",
+"name": "Grano",
+"min": 10,
+"max": 80,
+"default": 35,
+"display": "int"
+},
+{
+"key": "vary",
+"name": "Variar",
+"min": 0,
+"max": 100,
+"default": 0,
+"display": "int"
+},
+{
+"key": "ptn",
+"name": "Patron",
+"min": 0,
+"max": 998,
+"default": 0,
+"display": "int",
+"nudge_pct": 10
+},
+{
+"key": "pads",
+"name": "Notas",
+"options": [
+"PATRONES",
+"SLICES"
+],
+"default": "PATRONES",
+"automatable": false
+},
+{
+"key": "pt_prev",
+"name": "Patrones -",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "pt_next",
+"name": "Patrones +",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "ptname",
+"name": "Patron actual",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "ptinfo",
+"name": "Pagina de patrones",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_1",
+"name": "Patron 1",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_2",
+"name": "Patron 2",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_3",
+"name": "Patron 3",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_4",
+"name": "Patron 4",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_5",
+"name": "Patron 5",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_6",
+"name": "Patron 6",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_7",
+"name": "Patron 7",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_8",
+"name": "Patron 8",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_9",
+"name": "Patron 9",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_10",
+"name": "Patron 10",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_11",
+"name": "Patron 11",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_12",
+"name": "Patron 12",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_13",
+"name": "Patron 13",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_14",
+"name": "Patron 14",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_15",
+"name": "Patron 15",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "pl_16",
+"name": "Patron 16",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "vary_v",
+"name": "Variar valor",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "space_v",
+"name": "Reverb valor",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "output_v",
+"name": "Volumen valor",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_1",
+"name": "Onda 1",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_2",
+"name": "Onda 2",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_3",
+"name": "Onda 3",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_4",
+"name": "Onda 4",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_5",
+"name": "Onda 5",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_6",
+"name": "Onda 6",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_7",
+"name": "Onda 7",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_8",
+"name": "Onda 8",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_9",
+"name": "Onda 9",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_10",
+"name": "Onda 10",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_11",
+"name": "Onda 11",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_12",
+"name": "Onda 12",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_13",
+"name": "Onda 13",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_14",
+"name": "Onda 14",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_15",
+"name": "Onda 15",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_16",
+"name": "Onda 16",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_17",
+"name": "Onda 17",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_18",
+"name": "Onda 18",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_19",
+"name": "Onda 19",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_20",
+"name": "Onda 20",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_21",
+"name": "Onda 21",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_22",
+"name": "Onda 22",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_23",
+"name": "Onda 23",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_24",
+"name": "Onda 24",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_25",
+"name": "Onda 25",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_26",
+"name": "Onda 26",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_27",
+"name": "Onda 27",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_28",
+"name": "Onda 28",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_29",
+"name": "Onda 29",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_30",
+"name": "Onda 30",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_31",
+"name": "Onda 31",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_32",
+"name": "Onda 32",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_33",
+"name": "Onda 33",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_34",
+"name": "Onda 34",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_35",
+"name": "Onda 35",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_36",
+"name": "Onda 36",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_37",
+"name": "Onda 37",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_38",
+"name": "Onda 38",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_39",
+"name": "Onda 39",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_40",
+"name": "Onda 40",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_41",
+"name": "Onda 41",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_42",
+"name": "Onda 42",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_43",
+"name": "Onda 43",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_44",
+"name": "Onda 44",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_45",
+"name": "Onda 45",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_46",
+"name": "Onda 46",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_47",
+"name": "Onda 47",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_48",
+"name": "Onda 48",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_49",
+"name": "Onda 49",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_50",
+"name": "Onda 50",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_51",
+"name": "Onda 51",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_52",
+"name": "Onda 52",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_53",
+"name": "Onda 53",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_54",
+"name": "Onda 54",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_55",
+"name": "Onda 55",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_56",
+"name": "Onda 56",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_57",
+"name": "Onda 57",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_58",
+"name": "Onda 58",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_59",
+"name": "Onda 59",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_60",
+"name": "Onda 60",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_61",
+"name": "Onda 61",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_62",
+"name": "Onda 62",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_63",
+"name": "Onda 63",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_64",
+"name": "Onda 64",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_65",
+"name": "Onda 65",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_66",
+"name": "Onda 66",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_67",
+"name": "Onda 67",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_68",
+"name": "Onda 68",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_69",
+"name": "Onda 69",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_70",
+"name": "Onda 70",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_71",
+"name": "Onda 71",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_72",
+"name": "Onda 72",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_73",
+"name": "Onda 73",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_74",
+"name": "Onda 74",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_75",
+"name": "Onda 75",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_76",
+"name": "Onda 76",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_77",
+"name": "Onda 77",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_78",
+"name": "Onda 78",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_79",
+"name": "Onda 79",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_80",
+"name": "Onda 80",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_81",
+"name": "Onda 81",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_82",
+"name": "Onda 82",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_83",
+"name": "Onda 83",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_84",
+"name": "Onda 84",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_85",
+"name": "Onda 85",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_86",
+"name": "Onda 86",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_87",
+"name": "Onda 87",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_88",
+"name": "Onda 88",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_89",
+"name": "Onda 89",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_90",
+"name": "Onda 90",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_91",
+"name": "Onda 91",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_92",
+"name": "Onda 92",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_93",
+"name": "Onda 93",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_94",
+"name": "Onda 94",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_95",
+"name": "Onda 95",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_96",
+"name": "Onda 96",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_97",
+"name": "Onda 97",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_98",
+"name": "Onda 98",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_99",
+"name": "Onda 99",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_100",
+"name": "Onda 100",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_101",
+"name": "Onda 101",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_102",
+"name": "Onda 102",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_103",
+"name": "Onda 103",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_104",
+"name": "Onda 104",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_105",
+"name": "Onda 105",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_106",
+"name": "Onda 106",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_107",
+"name": "Onda 107",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_108",
+"name": "Onda 108",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_109",
+"name": "Onda 109",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_110",
+"name": "Onda 110",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_111",
+"name": "Onda 111",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_112",
+"name": "Onda 112",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_113",
+"name": "Onda 113",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_114",
+"name": "Onda 114",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_115",
+"name": "Onda 115",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_116",
+"name": "Onda 116",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_117",
+"name": "Onda 117",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_118",
+"name": "Onda 118",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_119",
+"name": "Onda 119",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_120",
+"name": "Onda 120",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_121",
+"name": "Onda 121",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_122",
+"name": "Onda 122",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_123",
+"name": "Onda 123",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "wv_124",
+"name": "Onda 124",
+"min": 0,
+"max": 127,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_1",
+"name": "Cursor 1",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_2",
+"name": "Cursor 2",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_3",
+"name": "Cursor 3",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_4",
+"name": "Cursor 4",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_5",
+"name": "Cursor 5",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_6",
+"name": "Cursor 6",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_7",
+"name": "Cursor 7",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_8",
+"name": "Cursor 8",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_9",
+"name": "Cursor 9",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_10",
+"name": "Cursor 10",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_11",
+"name": "Cursor 11",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_12",
+"name": "Cursor 12",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_13",
+"name": "Cursor 13",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_14",
+"name": "Cursor 14",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_15",
+"name": "Cursor 15",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_16",
+"name": "Cursor 16",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_17",
+"name": "Cursor 17",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_18",
+"name": "Cursor 18",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_19",
+"name": "Cursor 19",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ph_20",
+"name": "Cursor 20",
+"min": 0,
+"max": 31,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "fx1",
+"name": "FX ROLL",
+"min": 0,
+"max": 100,
+"default": 50,
+"display": "int"
+},
+{
+"key": "fx2",
+"name": "FX STUTTER",
+"min": 0,
+"max": 100,
+"default": 50,
+"display": "int"
+},
+{
+"key": "fx3",
+"name": "FX REVERSA",
+"min": 0,
+"max": 100,
+"default": 100,
+"display": "int"
+},
+{
+"key": "fx4",
+"name": "FX FRENO",
+"min": 0,
+"max": 100,
+"default": 50,
+"display": "int"
+},
+{
+"key": "fx5",
+"name": "FX MITAD",
+"min": 0,
+"max": 100,
+"default": 100,
+"display": "int"
+},
+{
+"key": "fx6",
+"name": "FX GATE",
+"min": 0,
+"max": 100,
+"default": 100,
+"display": "int"
+},
+{
+"key": "fx7",
+"name": "FX STRETCH",
+"min": 0,
+"max": 100,
+"default": 35,
+"display": "int"
+},
+{
+"key": "fx8",
+"name": "FX ECO",
+"min": 0,
+"max": 100,
+"default": 50,
+"display": "int"
+},
+{
+"key": "fa1",
+"name": "ROLL si/no",
+"options": [
+"OFF",
+"ON"
+],
+"default": "OFF"
+},
+{
+"key": "fa2",
+"name": "STUTTER si/no",
+"options": [
+"OFF",
+"ON"
+],
+"default": "OFF"
+},
+{
+"key": "fa3",
+"name": "REVERSA si/no",
+"options": [
+"OFF",
+"ON"
+],
+"default": "OFF"
+},
+{
+"key": "fa4",
+"name": "FRENO si/no",
+"options": [
+"OFF",
+"ON"
+],
+"default": "OFF"
+},
+{
+"key": "fa5",
+"name": "MITAD si/no",
+"options": [
+"OFF",
+"ON"
+],
+"default": "OFF"
+},
+{
+"key": "fa6",
+"name": "GATE si/no",
+"options": [
+"OFF",
+"ON"
+],
+"default": "OFF"
+},
+{
+"key": "fa7",
+"name": "STRETCH si/no",
+"options": [
+"OFF",
+"ON"
+],
+"default": "OFF"
+},
+{
+"key": "fa8",
+"name": "ECO si/no",
+"options": [
+"OFF",
+"ON"
+],
+"default": "OFF"
+},
+{
+"key": "q_x",
+"name": "Dedo X",
+"min": 0,
+"max": 1000,
+"default": 0,
+"display": "int",
+"automatable": false
+},
+{
+"key": "q_y",
+"name": "Dedo Y",
+"min": 0,
+"max": 1000,
+"default": 0,
+"display": "int",
+"automatable": false
+},
+{
+"key": "q_page",
+"name": "Compases a la vista",
+"options": [
+"1-2",
+"3-4"
+],
+"default": "1-2",
+"automatable": false
+},
+{
+"key": "q_mute",
+"name": "Mutear nota",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_del",
+"name": "Borrar nota",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_roll",
+"name": "Roll de la nota",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_back",
+"name": "Nota al reves",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_vol",
+"name": "Volumen de la nota",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_undo",
+"name": "Deshacer",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_orig",
+"name": "Patron original",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_sprev",
+"name": "Slice anterior",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_snext",
+"name": "Slice siguiente",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_tdn",
+"name": "Tono de la nota -",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_tup",
+"name": "Tono de la nota +",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_pprev",
+"name": "Patron anterior",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_pnext",
+"name": "Patron siguiente",
+"min": 0,
+"max": 1,
+"default": 0,
+"momentary": true,
+"automatable": false
+},
+{
+"key": "q_name",
+"name": "Patron",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "q_info",
+"name": "Nota",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "q_slice",
+"name": "Slice",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "q_tone",
+"name": "Tono de la nota",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_1",
+"name": "Notas 1",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_2",
+"name": "Notas 2",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_3",
+"name": "Notas 3",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_4",
+"name": "Notas 4",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_5",
+"name": "Notas 5",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_6",
+"name": "Notas 6",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_7",
+"name": "Notas 7",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_8",
+"name": "Notas 8",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_9",
+"name": "Notas 9",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_10",
+"name": "Notas 10",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_11",
+"name": "Notas 11",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_12",
+"name": "Notas 12",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_13",
+"name": "Notas 13",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_14",
+"name": "Notas 14",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_15",
+"name": "Notas 15",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_16",
+"name": "Notas 16",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_17",
+"name": "Notas 17",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_18",
+"name": "Notas 18",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_19",
+"name": "Notas 19",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_20",
+"name": "Notas 20",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_21",
+"name": "Notas 21",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_22",
+"name": "Notas 22",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_23",
+"name": "Notas 23",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_24",
+"name": "Notas 24",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_25",
+"name": "Notas 25",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_26",
+"name": "Notas 26",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_27",
+"name": "Notas 27",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_28",
+"name": "Notas 28",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_29",
+"name": "Notas 29",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_30",
+"name": "Notas 30",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_31",
+"name": "Notas 31",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "gr_32",
+"name": "Notas 32",
+"min": 0,
+"max": 41,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_1",
+"name": "Volumen 1",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_2",
+"name": "Volumen 2",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_3",
+"name": "Volumen 3",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_4",
+"name": "Volumen 4",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_5",
+"name": "Volumen 5",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_6",
+"name": "Volumen 6",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_7",
+"name": "Volumen 7",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_8",
+"name": "Volumen 8",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_9",
+"name": "Volumen 9",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_10",
+"name": "Volumen 10",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_11",
+"name": "Volumen 11",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_12",
+"name": "Volumen 12",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_13",
+"name": "Volumen 13",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_14",
+"name": "Volumen 14",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_15",
+"name": "Volumen 15",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_16",
+"name": "Volumen 16",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_17",
+"name": "Volumen 17",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_18",
+"name": "Volumen 18",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_19",
+"name": "Volumen 19",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_20",
+"name": "Volumen 20",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_21",
+"name": "Volumen 21",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_22",
+"name": "Volumen 22",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_23",
+"name": "Volumen 23",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_24",
+"name": "Volumen 24",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_25",
+"name": "Volumen 25",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_26",
+"name": "Volumen 26",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_27",
+"name": "Volumen 27",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_28",
+"name": "Volumen 28",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_29",
+"name": "Volumen 29",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_30",
+"name": "Volumen 30",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_31",
+"name": "Volumen 31",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "ln_32",
+"name": "Volumen 32",
+"min": 0,
+"max": 65,
+"default": 0,
+"display": "int",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_1",
+"name": "Slice de la nota 1",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_2",
+"name": "Slice de la nota 2",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_3",
+"name": "Slice de la nota 3",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_4",
+"name": "Slice de la nota 4",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_5",
+"name": "Slice de la nota 5",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_6",
+"name": "Slice de la nota 6",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_7",
+"name": "Slice de la nota 7",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_8",
+"name": "Slice de la nota 8",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_9",
+"name": "Slice de la nota 9",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_10",
+"name": "Slice de la nota 10",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_11",
+"name": "Slice de la nota 11",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_12",
+"name": "Slice de la nota 12",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_13",
+"name": "Slice de la nota 13",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_14",
+"name": "Slice de la nota 14",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_15",
+"name": "Slice de la nota 15",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_16",
+"name": "Slice de la nota 16",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_17",
+"name": "Slice de la nota 17",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_18",
+"name": "Slice de la nota 18",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_19",
+"name": "Slice de la nota 19",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_20",
+"name": "Slice de la nota 20",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_21",
+"name": "Slice de la nota 21",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_22",
+"name": "Slice de la nota 22",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_23",
+"name": "Slice de la nota 23",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_24",
+"name": "Slice de la nota 24",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_25",
+"name": "Slice de la nota 25",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_26",
+"name": "Slice de la nota 26",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_27",
+"name": "Slice de la nota 27",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_28",
+"name": "Slice de la nota 28",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_29",
+"name": "Slice de la nota 29",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_30",
+"name": "Slice de la nota 30",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_31",
+"name": "Slice de la nota 31",
+"display": "string",
+"live": true,
+"automatable": false
+},
+{
+"key": "sn_32",
+"name": "Slice de la nota 32",
+"display": "string",
+"live": true,
+"automatable": false
+}
+]
